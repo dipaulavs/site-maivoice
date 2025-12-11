@@ -293,6 +293,362 @@
             width: 600px;
             height: 400px;
         }
+
+        /* App Integration Carousel */
+        .app-integration {
+            padding: 4rem 0;
+            overflow: hidden;
+            background: #ffffeb;
+            white-space: nowrap;
+            position: relative;
+        }
+        
+        .marquee-track {
+            display: inline-flex;
+            animation: marquee-scroll 40s linear infinite;
+        }
+        
+        .marquee-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin: 0 3rem;
+            opacity: 0.6;
+            filter: grayscale(100%);
+            transition: all 0.3s;
+        }
+        
+        .marquee-item:hover {
+            opacity: 1;
+            filter: grayscale(0%);
+            transform: scale(1.1);
+        }
+        
+        @keyframes marquee-scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Speed Comparison */
+        .speed-comparison {
+            background-color: #1a1a1a;
+            color: #ffffeb;
+            padding: 6rem 2rem;
+            border-radius: 2.5rem;
+            margin: 2rem 1rem;
+            text-align: center;
+        }
+
+        .section-title {
+            font-family: 'EB Garamond', serif;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 1rem;
+            line-height: 1.1;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            max-width: 600px;
+            margin: 0 auto 4rem;
+            line-height: 1.6;
+        }
+
+        .comparison-visual {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .comp-bar-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .comp-label {
+            width: 100px;
+            text-align: right;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .comp-bar {
+            height: 60px;
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            padding: 0 1.5rem;
+            font-weight: 600;
+            font-size: 1.1rem;
+            white-space: nowrap;
+        }
+
+        .bar-keyboard {
+            width: 20%; /* Represents 45 wpm */
+            background-color: #333;
+            color: #fff;
+        }
+
+        .bar-voice {
+            width: 100%; /* Represents 220 wpm */
+            background-color: #034f46;
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .bar-voice::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; bottom: 0; right: 0;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transform: translateX(-100%);
+            animation: shimmer 2s infinite;
+        }
+        
+        @keyframes shimmer {
+            100% { transform: translateX(100%); }
+        }
+
+        /* Features Cards */
+        .features {
+            padding: 6rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: #fff;
+            padding: 3rem;
+            border-radius: 2.5rem;
+            border: 1px solid rgba(26,26,26,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: #034f46;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: #034f46;
+        }
+
+        .feature-title {
+            font-family: 'EB Garamond', serif;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-desc {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            padding: 6rem 2rem;
+            background: #ffffeb;
+            text-align: center;
+        }
+
+        .steps-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 4rem;
+            margin-top: 4rem;
+        }
+
+        .step-item {
+            flex: 1;
+            min-width: 250px;
+            max-width: 350px;
+        }
+
+        .step-number {
+            font-family: 'EB Garamond', serif;
+            font-size: 4rem;
+            color: rgba(3, 79, 70, 0.2);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .step-title {
+            font-weight: 700;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 6rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .testimonial-card {
+            background: #f5f5dc; /* Slightly darker cream */
+            padding: 2.5rem;
+            border-radius: 2rem;
+        }
+
+        .quote {
+            font-family: 'EB Garamond', serif;
+            font-size: 1.5rem;
+            font-style: italic;
+            margin-bottom: 2rem;
+            line-height: 1.4;
+        }
+
+        .author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: #ccc;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #fff;
+        }
+        
+        .avatar-1 { background: #034f46; }
+        .avatar-2 { background: #e67e22; }
+        .avatar-3 { background: #8e44ad; }
+
+        .author-info h4 {
+            font-size: 1rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .author-info p {
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        /* CTA Final */
+        .cta-final {
+            background-color: #1a1a1a;
+            color: #ffffeb;
+            padding: 8rem 2rem;
+            margin: 2rem 1rem;
+            border-radius: 5rem;
+            text-align: center;
+        }
+
+        .cta-final .cta-button {
+            background: #ffffeb;
+            color: #1a1a1a;
+            font-size: 1.25rem;
+            padding: 1.25rem 3rem;
+            margin-top: 2rem;
+        }
+
+        .cta-final .cta-button:hover {
+            background: #034f46;
+            color: #fff;
+        }
+
+        /* Footer */
+        .footer {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            border-top: 1px solid rgba(26,26,26,0.1);
+        }
+
+        .footer-logo {
+            font-family: 'EB Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-links a {
+            color: #1a1a1a;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #034f46;
+        }
+        
+        /* Fade in on scroll */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 3rem;
+            }
+            
+            .comp-bar-container {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+            
+            .comp-label {
+                text-align: left;
+                width: auto;
+            }
+            
+            .bar-keyboard, .bar-voice {
+                width: 100%;
+            }
+            
+            .cta-final {
+                border-radius: 2.5rem;
+                padding: 4rem 1.5rem;
+            }
+        }
     </style>
 </head>
 <body>
@@ -373,6 +729,177 @@
             </div>
         </div>
     </section>
+
+    <!-- App Integration Carousel -->
+    <section class="app-integration">
+        <div class="marquee-track">
+            <!-- First set -->
+            <span class="marquee-item">💬 WhatsApp</span>
+            <span class="marquee-item">⚡ Slack</span>
+            <span class="marquee-item">📧 Gmail</span>
+            <span class="marquee-item">📝 Notion</span>
+            <span class="marquee-item">💻 VS Code</span>
+            <span class="marquee-item">🎨 Figma</span>
+            <span class="marquee-item">🤖 ChatGPT</span>
+            <span class="marquee-item">🍎 Notes</span>
+            <!-- Duplicate set -->
+            <span class="marquee-item">💬 WhatsApp</span>
+            <span class="marquee-item">⚡ Slack</span>
+            <span class="marquee-item">📧 Gmail</span>
+            <span class="marquee-item">📝 Notion</span>
+            <span class="marquee-item">💻 VS Code</span>
+            <span class="marquee-item">🎨 Figma</span>
+            <span class="marquee-item">🤖 ChatGPT</span>
+            <span class="marquee-item">🍎 Notes</span>
+        </div>
+        <p style="text-align: center; margin-top: 2rem; opacity: 0.5; font-size: 0.9rem; font-weight: 500;">INTEGRAÇÃO NATIVA COM TODOS OS SEUS APPS</p>
+    </section>
+
+    <!-- Speed Comparison -->
+    <section class="speed-comparison fade-in-section">
+        <h2 class="section-title">4x mais rápido que digitar</h2>
+        <p class="section-subtitle">Após 150 anos usando o mesmo teclado, voz que realmente funciona finalmente chegou.</p>
+        
+        <div class="comparison-visual">
+            <div class="comp-bar-container">
+                <span class="comp-label">Teclado</span>
+                <div class="comp-bar bar-keyboard">45 wpm</div>
+            </div>
+            <div class="comp-bar-container">
+                <span class="comp-label">mAI Voice</span>
+                <div class="comp-bar bar-voice">220 wpm ⚡</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Cards -->
+    <section class="features fade-in-section">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🎙️</div>
+                <h3 class="feature-title">Transcrição com IA</h3>
+                <p class="feature-desc">Powered by Groq Whisper. Processa sua fala em milissegundos com pontuação e formatação automáticas perfeitas.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3 class="feature-title">Dicionário Pessoal</h3>
+                <p class="feature-desc">O mAI Voice aprende suas palavras únicas, nomes de projetos, siglas e termos técnicos que só você usa.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3 class="feature-title">Atalhos de Voz</h3>
+                <p class="feature-desc">Crie comandos mágicos. Diga "calendário" e ele cola seu link do Calendly. Diga "email" e ele cola sua assinatura.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works fade-in-section">
+        <h2 class="section-title">Como funciona</h2>
+        <div class="steps-container">
+            <div class="step-item">
+                <span class="step-number">01</span>
+                <h3 class="step-title">Pressione ⌘+Y</h3>
+                <p>Ative o mAI Voice instantaneamente em qualquer lugar do seu Mac.</p>
+            </div>
+            <div class="step-item">
+                <span class="step-number">02</span>
+                <h3 class="step-title">Fale naturalmente</h3>
+                <p>Não precisa falar como um robô. Fale rápido, gagueje, corrija-se. A IA entende.</p>
+            </div>
+            <div class="step-item">
+                <span class="step-number">03</span>
+                <h3 class="step-title">Texto pronto</h3>
+                <p>Seu texto aparece magicamente digitado, pontuado e formatado no app ativo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials fade-in-section">
+        <div style="text-align: center;">
+            <h2 class="section-title">O que dizem sobre mAI Voice</h2>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p class="quote">"Mudou completamente minha forma de responder emails. O que levava 10 minutos agora leva 30 segundos."</p>
+                <div class="author">
+                    <div class="author-avatar avatar-1">JP</div>
+                    <div class="author-info">
+                        <h4>João Paulo</h4>
+                        <p>Senior Developer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="quote">"Finalmente um voice-to-text que funciona com sotaque brasileiro e termos técnicos. É bruxaria."</p>
+                <div class="author">
+                    <div class="author-avatar avatar-2">AM</div>
+                    <div class="author-info">
+                        <h4>Ana Maria</h4>
+                        <p>UX Writer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="quote">"Economizo horas por semana escrevendo documentação e specs. O dicionário pessoal é o killer feature."</p>
+                <div class="author">
+                    <div class="author-avatar avatar-3">RS</div>
+                    <div class="author-info">
+                        <h4>Ricardo Silva</h4>
+                        <p>Product Manager</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="cta-final fade-in-section">
+        <h2 class="section-title">Comece a falar</h2>
+        <p class="section-subtitle">4x mais rápido que digitar. Pontuação perfeita. Funciona em qualquer app.</p>
+        <a href="#" class="cta-button">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width: 24px; height: 24px;">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+            </svg>
+            Baixar mAI Voice Grátis
+        </a>
+        <p class="availability" style="color: rgba(255,255,255,0.6); margin-top: 2rem;">Disponível para macOS 14+</p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">mAI Voice</div>
+        <div class="footer-links">
+            <a href="#">GitHub</a>
+            <a href="#">Privacidade</a>
+            <a href="#">Termos</a>
+        </div>
+        <div style="font-size: 0.9rem; color: #666;">© 2024 mAI Voice</div>
+    </footer>
+    
+    <script>
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-section').forEach(section => {
+            section.classList.add('fade-in');
+            observer.observe(section);
+        });
+    </script>
 
     <script>
         // Animate typing text
